@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Insights and practical ideas from Prime Tech Solution.">
+  <title>Insights | Prime Tech Solution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <a class="brand" href="index.html" aria-label="Prime Tech Solution home">
+      <span class="brand-mark" aria-hidden="true"><span>P</span></span>
+      <span>Prime <b>Tech Solution</b></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#about">Team</a>
+      <a href="index.html#insights">Insights</a>
+      <div class="nav-dropdown">
+        <button class="more-button" type="button" aria-expanded="false" aria-controls="more-menu">
+          More <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-dropdown-menu" id="more-menu" hidden>
+          <a href="index.html#testimonials">Testimonials</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="index.html#about">Our Team</a>
+          <a href="index.html#insights">Blogs</a>
+          <a href="careers.html">Careers</a>
+          <a href="payments.html">Payments</a>
+          <div class="nav-mobile-links">
+            <a href="index.html#about">About</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#projects">Our Portfolio</a>
+            <a href="index.html#insights">Insights</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span aria-hidden="true">☾</span>
+      </button>
+      <a class="sign-in" href="signin.html">Sign In</a>
+      <a class="sign-up" href="signup.html">Sign Up</a>
+    </div>
+  </header>
+
+  <main>
+    <article id="insight-article" hidden>
+      <section class="service-detail-hero insight-detail-hero">
+        <div class="service-detail-hero-inner">
+          <p class="service-breadcrumb"><a href="index.html#insights">Insights</a><span>/</span><span id="insight-breadcrumb-title"></span></p>
+          <p class="eyebrow"><span></span> Prime Tech Solution / Insights</p>
+          <p class="insight-detail-meta"><span id="insight-category"></span><span aria-hidden="true">·</span><span id="insight-read-time"></span></p>
+          <h1 id="insight-title"></h1>
+          <p class="service-detail-intro insight-standfirst" id="insight-standfirst"></p>
+          <div class="service-detail-actions">
+            <a class="button button-light" href="index.html#contact">Talk to our team <span>→</span></a>
+            <a class="service-back-link" href="index.html#insights">Back to insights</a>
+          </div>
+        </div>
+        <div class="service-detail-index" aria-hidden="true">PTS</div>
+      </section>
+
+      <div class="insight-article-layout">
+        <div class="insight-copy" id="insight-content"></div>
+        <a class="insight-return-link" href="index.html#insights">← Browse all insights</a>
+      </div>
+
+      <section class="service-detail-cta">
+        <div>
+          <p class="section-label">Have a question or idea?</p>
+          <h2>Let’s make your next move <span>count.</span></h2>
+          <p>Talk with Prime Tech Solution about the goals behind your next digital project.</p>
+        </div>
+        <a class="cta-button" href="index.html#contact"><span>Start a conversation</span><b>↗</b></a>
+      </section>
+    </article>
+
+    <section class="service-not-found" id="insight-not-found" hidden>
+      <p class="section-label">Insight not found</p>
+      <h1>We couldn't find that article.</h1>
+      <p>Choose an article from Insights to explore practical ideas for your next digital project.</p>
+      <a class="button button-light" href="index.html#insights">Browse insights <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom"><span>© 2026 Prime Tech Solution. All rights reserved.</span><div><a href="index.html#insights">Insights</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="index.html#top">Back to top ↑</a></div></div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="insight-page.js"></script>
+</body>
+</html>

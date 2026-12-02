@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f2d2b4"/><stop offset="1" stop-color="#d89678"/></linearGradient></defs>
+  <rect width="720" height="380" fill="url(#bg)"/><circle cx="170" cy="185" r="132" fill="#f3bd79" opacity=".6"/>
+  <path d="M80 300c90-60 168-49 241 2" fill="none" stroke="#fff1df" stroke-width="4" opacity=".75"/>
+  <rect x="268" y="31" width="184" height="318" rx="29" fill="#293535"/>
+  <rect x="277" y="41" width="166" height="296" rx="22" fill="#fbf8ef"/><rect x="329" y="49" width="60" height="6" rx="3" fill="#293535"/>
+  <text x="298" y="91" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#354644">Today</text>
+  <rect x="296" y="108" width="128" height="94" rx="12" fill="#e7d8c3"/>
+  <circle cx="360" cy="155" r="28" fill="none" stroke="#d58362" stroke-width="8" stroke-dasharray="132 42" transform="rotate(-90 360 155)"/>
+  <text x="346" y="159" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#354644">78%</text>
+  <rect x="296" y="216" width="128" height="42" rx="9" fill="#e2ece1"/><circle cx="316" cy="237" r="10" fill="#86a587"/>
+  <rect x="335" y="231" width="68" height="6" rx="3" fill="#a5b3a5"/><rect x="335" y="242" width="48" height="5" rx="2" fill="#c4cec3"/>
+  <rect x="296" y="270" width="128" height="42" rx="9" fill="#f2e7d9"/><circle cx="316" cy="291" r="10" fill="#e3b46d"/>
+  <rect x="335" y="285" width="68" height="6" rx="3" fill="#b9aaa0"/><rect x="335" y="296" width="48" height="5" rx="2" fill="#d6c9bf"/>
+  <circle cx="537" cy="113" r="43" fill="#f8e9d8" opacity=".85"/><path d="M521 126c0-22 8-36 19-51 10 17 18 31 16 51-9 13-27 13-35 0z" fill="#718e70"/>
+</svg>

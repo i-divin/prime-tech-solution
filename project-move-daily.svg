@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8d8ae"/><stop offset="1" stop-color="#eaa982"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#864d39" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="720" height="380" fill="url(#bg)"/>
+  <circle cx="163" cy="184" r="126" fill="#f6bf7c" opacity=".7"/>
+  <path d="M74 289c59-41 114-30 170-2 48 24 93 27 145 1" fill="none" stroke="#fff4e8" stroke-width="3" opacity=".75"/>
+  <path d="M81 307c49-24 96-20 142 1" fill="none" stroke="#fff4e8" stroke-width="2" opacity=".55"/>
+  <g transform="translate(193 49) rotate(7 105 145)" filter="url(#shadow)">
+    <rect x="0" y="0" width="206" height="282" rx="28" fill="#222c2d"/>
+    <rect x="8" y="9" width="190" height="264" rx="22" fill="#fffaf4"/>
+    <rect x="76" y="15" width="53" height="6" rx="3" fill="#222c2d"/>
+    <text x="27" y="57" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#253538">Good morning, Alex</text>
+    <text x="27" y="78" font-family="Arial,sans-serif" font-size="10" fill="#8c9692">A little movement goes a long way.</text>
+    <rect x="25" y="95" width="156" height="91" rx="13" fill="#f5d9bb"/>
+    <circle cx="70" cy="140" r="28" fill="none" stroke="#dd784d" stroke-width="7" stroke-dasharray="138 38" transform="rotate(-90 70 140)"/>
+    <circle cx="70" cy="140" r="17" fill="#fffaf4"/>
+    <text x="60" y="143" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#354445">72%</text>
+    <text x="112" y="132" font-family="Arial,sans-serif" font-size="10" fill="#6d7773">DAILY GOAL</text>
+    <text x="112" y="151" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#354445">6,420</text>
+    <text x="112" y="168" font-family="Arial,sans-serif" font-size="9" fill="#6d7773">steps so far</text>
+    <rect x="25" y="199" width="156" height="48" rx="10" fill="#fff"/>
+    <circle cx="49" cy="223" r="13" fill="#dfe9d4"/>
+    <path d="M45 224l4-7 4 7m-4-7v13" stroke="#617c5b" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <rect x="72" y="214" width="77" height="6" rx="3" fill="#b9c1b6"/>
+    <rect x="72" y="226" width="52" height="5" rx="2" fill="#d5d9d1"/>
+  </g>
+  <g transform="translate(482 90)">
+    <circle cx="48" cy="48" r="46" fill="#f8e9d8" opacity=".85"/>
+    <path d="M28 66c4-17 16-27 21-40 7 11 18 23 19 39-9 13-29 13-40 1z" fill="#609073"/>
+    <path d="M48 42v38" stroke="#f8e9d8" stroke-width="3"/>
+    <path d="M46 59l-11-8m13 13 12-10" stroke="#f8e9d8" stroke-width="2"/>
+  </g>
+  <circle cx="523" cy="260" r="6" fill="#fff2df"/><circle cx="552" cy="288" r="4" fill="#fff2df"/><circle cx="477" cy="285" r="3" fill="#fff2df"/>
+</svg>

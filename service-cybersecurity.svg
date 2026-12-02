@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#b8d5d3"/><stop offset="1" stop-color="#779f9d"/></linearGradient></defs>
+  <rect width="720" height="380" fill="url(#bg)"/><rect x="74" y="48" width="572" height="286" rx="15" fill="#203a3d"/>
+  <rect x="74" y="48" width="572" height="39" rx="15" fill="#2c4a4b"/><path d="M74 68v19h572V68" fill="#2c4a4b"/>
+  <circle cx="98" cy="67" r="5" fill="#e3bd78"/><rect x="122" y="62" width="180" height="9" rx="4" fill="#668584"/>
+  <rect x="101" y="112" width="166" height="185" rx="9" fill="#2c4a4b"/><text x="121" y="143" font-family="Arial,sans-serif" font-size="10" letter-spacing="1" fill="#b7ccbf">SYSTEM STATUS</text>
+  <circle cx="185" cy="205" r="40" fill="none" stroke="#4d6c66" stroke-width="9"/><path d="M185 165a40 40 0 1 1-37 55" fill="none" stroke="#81bb94" stroke-width="9" stroke-linecap="round"/>
+  <path d="M185 183l22 10v19c0 20-22 34-22 34s-22-14-22-34v-19z" fill="#e7c77f"/><path d="M176 210l7 7 13-16" fill="none" stroke="#354d43" stroke-width="4" stroke-linecap="round"/>
+  <rect x="291" y="112" width="327" height="82" rx="8" fill="#2c4a4b"/><rect x="312" y="132" width="132" height="8" rx="4" fill="#81a19b"/><rect x="312" y="151" width="215" height="7" rx="3" fill="#52716e"/>
+  <circle cx="580" cy="153" r="15" fill="#81bb94"/>
+  <rect x="291" y="209" width="327" height="88" rx="8" fill="#2c4a4b"/><path d="M315 268l42-24 45 10 44-33 48 22 43-35 49 15" fill="none" stroke="#71b4a1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

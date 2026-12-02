@@ -1,0 +1,24 @@
+{
+  "name": "prime-tech-solution",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prime Tech Solution website and local inquiry management backend",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "create-admin": "node server.js create-admin",
+    "set-admin-password": "node server.js set-admin-password",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "better-sqlite3": "^12.2.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "express-session": "^1.18.2",
+    "helmet": "^8.1.0"
+  }
+}

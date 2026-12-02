@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Private Prime Tech Solution inquiry and user management dashboard.">
+  <title>Admin Dashboard | Prime Tech Solution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="admin-topbar">
+    <a class="brand" href="index.html" aria-label="Prime Tech Solution home">
+      <span class="brand-mark" aria-hidden="true"><span>P</span></span>
+      <span>Prime <b>Tech Solution</b></span>
+    </a>
+    <div class="admin-top-actions">
+      <a href="index.html">View website ↗</a>
+      <button id="admin-logout" type="button">Sign out</button>
+    </div>
+  </header>
+  <main class="admin-page">
+    <section class="admin-heading">
+      <div>
+        <p class="section-label">Private workspace</p>
+        <h1>Admin <span>dashboard</span></h1>
+        <p id="admin-welcome">Loading your workspace…</p>
+      </div>
+      <a class="contact-submit" href="contact.html">View inquiry form <span aria-hidden="true">↗</span></a>
+    </section>
+    <p class="admin-message" id="admin-message" role="status" aria-live="polite"></p>
+    <section class="admin-stats" aria-label="Dashboard summary">
+      <article><span>Total inquiries</span><strong id="inquiry-count">—</strong></article>
+      <article><span>Open inquiries</span><strong id="open-inquiry-count">—</strong></article>
+      <article><span>Registered users</span><strong id="user-count">—</strong></article>
+      <article><span>Active users</span><strong id="active-user-count">—</strong></article>
+    </section>
+    <section class="admin-panel">
+      <div class="admin-panel-heading">
+        <div>
+          <p class="section-label">Manage records</p>
+          <h2>Customer activity</h2>
+        </div>
+        <div class="admin-tabs" role="tablist" aria-label="Choose dashboard records">
+          <button id="inquiries-tab" type="button" role="tab" aria-selected="true" aria-controls="inquiries-panel">Inquiries</button>
+          <button id="users-tab" type="button" role="tab" aria-selected="false" aria-controls="users-panel">Users</button>
+        </div>
+      </div>
+      <div id="inquiries-panel" role="tabpanel" aria-labelledby="inquiries-tab">
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead><tr><th>Received</th><th>Request</th><th>Customer</th><th>Status</th><th>Action</th></tr></thead>
+            <tbody id="inquiries-list"><tr><td colspan="5">Loading inquiries…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+      <div id="users-panel" role="tabpanel" aria-labelledby="users-tab" hidden>
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead><tr><th>Account</th><th>Joined</th><th>Role</th><th>Access</th><th>Actions</th></tr></thead>
+            <tbody id="users-list"><tr><td colspan="5">Loading users…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <p class="admin-footnote">Passwords are never shown in this dashboard. User access can be disabled or accounts removed.</p>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>

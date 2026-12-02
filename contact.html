@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tell Prime Tech Solution about your project and get in touch with the sales team.">
+  <title>Start a Project | Prime Tech Solution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <a class="brand" href="index.html" aria-label="Prime Tech Solution home">
+      <span class="brand-mark" aria-hidden="true"><span>P</span></span>
+      <span>Prime <b>Tech Solution</b></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#about">Team</a>
+      <a href="index.html#insights">Insights</a>
+      <div class="nav-dropdown">
+        <button class="more-button" type="button" aria-expanded="false" aria-controls="more-menu">
+          More <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-dropdown-menu" id="more-menu" hidden>
+          <a href="index.html#testimonials">Testimonials</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="index.html#about">Our Team</a>
+          <a href="index.html#insights">Blogs</a>
+          <a href="careers.html">Careers</a>
+          <a href="payments.html">Payments</a>
+          <div class="nav-mobile-links">
+            <a href="index.html#about">About</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#projects">Our Portfolio</a>
+            <a href="index.html#insights">Insights</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span aria-hidden="true">☾</span>
+      </button>
+      <a class="sign-in" href="signin.html">Sign In</a>
+      <a class="sign-up" href="signup.html">Sign Up</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-page-hero">
+      <p class="section-label">Start a project</p>
+      <h1>Tell us what you’re <span>planning.</span></h1>
+      <p>Share a little about your goals. Our sales team will review your inquiry and get in touch.</p>
+      <p class="contact-breadcrumb"><a href="index.html">Home</a><span>/</span><span>Start a project</span></p>
+    </section>
+
+    <section class="contact-page-layout">
+      <div class="contact-form-card">
+        <p class="section-label">Project inquiry</p>
+        <h2>How can we help?</h2>
+        <p class="contact-form-intro">Complete the form and send your project inquiry directly to our team.</p>
+        <form id="project-inquiry-form" method="post" action="/api/inquiries">
+          <div class="contact-form-grid">
+            <label class="contact-field">
+              <span>Full name <b>*</b></span>
+              <input name="fullName" type="text" autocomplete="name" placeholder="Your name" required>
+            </label>
+            <label class="contact-field">
+              <span>Email address <b>*</b></span>
+              <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            </label>
+            <label class="contact-field">
+              <span>Phone or WhatsApp</span>
+              <input name="phone" type="tel" autocomplete="tel" placeholder="Your phone number">
+            </label>
+            <label class="contact-field">
+              <span>Company name</span>
+              <input name="company" type="text" autocomplete="organization" placeholder="Your company (optional)">
+            </label>
+            <label class="contact-field">
+              <span>Service you’re interested in <b>*</b></span>
+              <select name="service" required>
+                <option value="" selected disabled>Select a service</option>
+                <option>Web Development</option>
+                <option>Mobile App Development</option>
+                <option>Graphic Design</option>
+                <option>UI/UX Design</option>
+                <option>SEO Services</option>
+                <option>Digital Marketing</option>
+                <option>E-Commerce Development</option>
+                <option>Social Media Management</option>
+                <option>Cloud Solutions</option>
+                <option>Cybersecurity Services</option>
+                <option>Maintenance &amp; Support</option>
+                <option>Performance Optimization</option>
+                <option>Email Marketing Solutions</option>
+                <option>AI &amp; Machine Learning Solutions</option>
+                <option>Motion Graphics &amp; Video Editing</option>
+                <option>Custom Software Development</option>
+                <option>Content Management Systems</option>
+                <option>Brand Strategy &amp; Identity Design</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label class="contact-field">
+              <span>Subject</span>
+              <input name="subject" type="text" placeholder="What is this project about?">
+            </label>
+            <label class="contact-field contact-field-wide">
+              <span>Project details <b>*</b></span>
+              <textarea name="message" rows="6" placeholder="Tell us about your goals, timeline, or any details that will help us understand your project." required></textarea>
+            </label>
+          </div>
+          <button class="contact-submit" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
+          <p class="contact-form-note">Your inquiry is stored securely so our team can review and follow up.</p>
+          <p class="contact-form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <aside class="contact-info-column">
+        <div class="contact-info-card">
+          <p class="section-label">Sales team</p>
+          <h2>Let’s talk directly.</h2>
+          <p>Prefer to reach out yourself? Contact us by email, phone, or WhatsApp.</p>
+          <a class="contact-info-link" href="mailto:cyubahirofiston22@gmai.com"><span>Email</span><b>cyubahirofiston22@gmai.com ↗</b></a>
+          <a class="contact-info-link" href="tel:+250727590479"><span>Call</span><b>+250 727 590 479 ↗</b></a>
+          <a class="contact-info-link" href="https://wa.me/250727590479" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><b>+250 727 590 479 ↗</b></a>
+        </div>
+        <div class="contact-next-steps">
+          <p class="section-label">What happens next</p>
+          <ol>
+            <li><span>01</span> We review your project details.</li>
+            <li><span>02</span> Our team follows up to discuss your goals.</li>
+            <li><span>03</span> We outline a practical next step together.</li>
+          </ol>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom"><span>© 2026 Prime Tech Solution. All rights reserved.</span><div><a href="index.html">Home</a><a href="payments.html">Payments</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#top">Back to top ↑</a></div></div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="contact-page.js"></script>
+</body>
+</html>

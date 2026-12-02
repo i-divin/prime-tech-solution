@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#c0d0da"/><stop offset="1" stop-color="#8fa9b2"/></linearGradient></defs>
+  <rect width="720" height="380" fill="url(#bg)"/><rect x="77" y="49" width="566" height="284" rx="14" fill="#25353b"/>
+  <rect x="77" y="49" width="566" height="39" rx="14" fill="#32454a"/><circle cx="101" cy="68" r="5" fill="#e6c67b"/><rect x="125" y="63" width="172" height="9" rx="4" fill="#71888a"/>
+  <rect x="99" y="107" width="135" height="202" rx="7" fill="#304348"/>
+  <rect x="118" y="130" width="82" height="8" rx="4" fill="#7f9b9b"/><rect x="118" y="153" width="64" height="7" rx="3" fill="#5f797a"/>
+  <rect x="118" y="177" width="89" height="7" rx="3" fill="#5f797a"/><rect x="118" y="201" width="72" height="7" rx="3" fill="#5f797a"/>
+  <rect x="118" y="225" width="84" height="7" rx="3" fill="#5f797a"/><rect x="118" y="249" width="62" height="7" rx="3" fill="#5f797a"/>
+  <text x="260" y="127" font-family="monospace" font-size="13" fill="#d9c27f">function</text><text x="326" y="127" font-family="monospace" font-size="13" fill="#99c3a9"> buildProduct() {</text>
+  <text x="280" y="156" font-family="monospace" font-size="13" fill="#d7a88f">const</text><text x="324" y="156" font-family="monospace" font-size="13" fill="#dce2d8"> experience =</text>
+  <text x="300" y="185" font-family="monospace" font-size="13" fill="#9bb6d1">design</text><text x="350" y="185" font-family="monospace" font-size="13" fill="#dce2d8"> + technology;</text>
+  <text x="280" y="214" font-family="monospace" font-size="13" fill="#d7a88f">return</text><text x="328" y="214" font-family="monospace" font-size="13" fill="#dce2d8"> something useful;</text>
+  <text x="260" y="243" font-family="monospace" font-size="13" fill="#99c3a9">}</text>
+  <path d="M268 275h126" stroke="#4f696c" stroke-width="2"/><circle cx="279" cy="292" r="5" fill="#84b495"/><rect x="295" y="288" width="150" height="7" rx="3" fill="#617b7d"/>
+</svg>

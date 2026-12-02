@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e7d7bd"/><stop offset="1" stop-color="#c5ac89"/></linearGradient></defs>
+  <rect width="720" height="380" fill="url(#bg)"/><rect x="76" y="48" width="568" height="286" rx="14" fill="#faf8f1"/>
+  <rect x="76" y="48" width="568" height="40" rx="14" fill="#46534c"/><path d="M76 69v19h568V69" fill="#46534c"/><circle cx="100" cy="68" r="5" fill="#e4c57a"/>
+  <rect x="95" y="108" width="127" height="204" rx="8" fill="#e8e9df"/><rect x="113" y="130" width="89" height="10" rx="5" fill="#acb8a8"/>
+  <rect x="113" y="157" width="75" height="8" rx="4" fill="#c2cbbd"/><rect x="113" y="180" width="83" height="8" rx="4" fill="#c2cbbd"/>
+  <rect x="113" y="203" width="66" height="8" rx="4" fill="#c2cbbd"/><rect x="113" y="236" width="88" height="42" rx="6" fill="#d6e0d2"/>
+  <text x="247" y="126" font-family="Arial,sans-serif" font-size="11" letter-spacing="2" fill="#788276">PAGES</text>
+  <rect x="247" y="143" width="171" height="144" rx="8" fill="#f0e2d3"/><rect x="434" y="143" width="171" height="144" rx="8" fill="#e3e8dc"/>
+  <rect x="260" y="156" width="145" height="75" rx="5" fill="#cc9271"/><circle cx="334" cy="194" r="19" fill="#f0d091"/>
+  <rect x="260" y="245" width="102" height="7" rx="3" fill="#b8b2a7"/><rect x="260" y="261" width="129" height="7" rx="3" fill="#d0c9bd"/>
+  <rect x="447" y="156" width="145" height="75" rx="5" fill="#b6c5a9"/><path d="M482 219c-2-28 10-46 28-57 14 22 16 39 6 57" fill="#778f70"/>
+  <rect x="447" y="245" width="102" height="7" rx="3" fill="#b8b2a7"/><rect x="447" y="261" width="129" height="7" rx="3" fill="#d0c9bd"/>
+</svg>

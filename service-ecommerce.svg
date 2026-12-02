@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eadcc6"/><stop offset="1" stop-color="#c8b296"/></linearGradient></defs>
+  <rect width="720" height="380" fill="url(#bg)"/><rect x="70" y="45" width="580" height="292" rx="13" fill="#fbf8ef"/>
+  <rect x="70" y="45" width="580" height="43" rx="13" fill="#fffdf7"/><text x="96" y="73" font-family="Georgia,serif" font-size="18" letter-spacing="2" fill="#405347">NORTH / HOME</text>
+  <rect x="426" y="62" width="65" height="7" rx="3" fill="#c7c8b9"/><rect x="507" y="62" width="48" height="7" rx="3" fill="#c7c8b9"/>
+  <rect x="91" y="108" width="538" height="92" rx="7" fill="#e6e8d9"/><text x="115" y="146" font-family="Georgia,serif" font-size="24" fill="#48574a">A calmer kind of home.</text><rect x="115" y="163" width="127" height="20" rx="10" fill="#bb7958"/>
+  <rect x="91" y="218" width="164" height="97" rx="7" fill="#f1e9dc"/><rect x="278" y="218" width="164" height="97" rx="7" fill="#e6e7d9"/><rect x="465" y="218" width="164" height="97" rx="7" fill="#f2e6d9"/>
+  <path d="M131 286h84m-74-2v18m64-18v18m-64-41q0-24 23-24h25q22 0 22 24v23h-70z" fill="#b97959"/>
+  <circle cx="359" cy="262" r="23" fill="#dfc27e"/><path d="M350 289h18m-9-27v27" stroke="#7d8b6c" stroke-width="5"/>
+  <path d="M520 287c-6-21-4-42 11-62 13 19 14 39 8 62m-11-34-18-14m22 22 17-17" fill="none" stroke="#6e896f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M524 286h30l-5 24h-20z" fill="#bd8064"/>
+</svg>

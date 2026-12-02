@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e0c8b7"/><stop offset="1" stop-color="#bf9888"/></linearGradient></defs>
+  <rect width="720" height="380" fill="url(#bg)"/><rect x="86" y="48" width="282" height="284" rx="5" fill="#faf5ec"/>
+  <rect x="397" y="48" width="236" height="284" rx="5" fill="#35443d"/>
+  <text x="112" y="98" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" fill="#8b6558">BRAND / NOTES</text>
+  <path d="M119 221l79-96 77 96z" fill="#c77c61"/><circle cx="276" cy="177" r="47" fill="#e7c579"/>
+  <path d="M193 246h128" stroke="#ded3c6" stroke-width="2"/><text x="113" y="282" font-family="Georgia,serif" font-size="26" fill="#4b5148">A better kind</text>
+  <text x="113" y="312" font-family="Georgia,serif" font-size="26" fill="#4b5148">of everyday.</text>
+  <text x="425" y="93" font-family="Arial,sans-serif" font-size="10" letter-spacing="2" fill="#dac795">IDENTITY SYSTEM</text>
+  <circle cx="453" cy="151" r="22" fill="#e7c579"/><circle cx="516" cy="151" r="22" fill="#c77c61"/><circle cx="579" cy="151" r="22" fill="#91a087"/>
+  <rect x="425" y="197" width="175" height="1" fill="#65736a"/><text x="425" y="235" font-family="Georgia,serif" font-size="24" fill="#f5eee2">STUDIO</text>
+  <text x="425" y="264" font-family="Arial,sans-serif" font-size="10" letter-spacing="3" fill="#b8c0b1">STRATEGY  /  STORY</text>
+</svg>

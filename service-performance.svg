@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#d4d7b6"/><stop offset="1" stop-color="#a4b38c"/></linearGradient></defs>
+  <rect width="720" height="380" fill="url(#bg)"/><rect x="89" y="49" width="542" height="284" rx="15" fill="#f9f8ef"/>
+  <rect x="89" y="49" width="542" height="39" rx="15" fill="#36463e"/><path d="M89 69v19h542V69" fill="#36463e"/><circle cx="112" cy="68" r="5" fill="#e4c77b"/>
+  <text x="117" y="119" font-family="Arial,sans-serif" font-size="11" letter-spacing="2" fill="#69776b">LOAD TIME</text>
+  <text x="117" y="156" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#36463e">0.8 sec</text>
+  <circle cx="487" cy="195" r="90" fill="none" stroke="#e5e9dd" stroke-width="20"/>
+  <path d="M408 239a90 90 0 1 1 144-3" fill="none" stroke="#7a9a71" stroke-width="20" stroke-linecap="round"/>
+  <path d="M487 194l55-52" stroke="#d07d59" stroke-width="8" stroke-linecap="round"/><circle cx="487" cy="194" r="12" fill="#36463e"/>
+  <rect x="117" y="188" width="206" height="103" rx="9" fill="#eef1e8"/>
+  <path d="M135 265l31-18 28 7 29-34 28 12 36-39" fill="none" stroke="#8ba57e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="117" y="302" width="206" height="8" rx="4" fill="#d9ddcf"/>
+</svg>

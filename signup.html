@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a Prime Tech Solution account to get started.">
+  <title>Sign Up | Prime Tech Solution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-auth-page="signup">
+  <header class="header" id="top">
+    <a class="brand" href="index.html" aria-label="Prime Tech Solution home">
+      <span class="brand-mark" aria-hidden="true"><span>P</span></span>
+      <span>Prime <b>Tech Solution</b></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#insights">Insights</a>
+      <div class="nav-dropdown">
+        <button class="more-button" type="button" aria-expanded="false" aria-controls="more-menu">More <span aria-hidden="true">⌄</span></button>
+        <div class="nav-dropdown-menu" id="more-menu" hidden>
+          <a href="careers.html">Careers</a>
+          <a href="payments.html">Payments</a>
+          <div class="nav-mobile-links">
+            <a href="index.html#about">About</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#insights">Insights</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+      <a class="sign-in" href="signin.html">Sign In</a>
+      <a class="sign-up" href="signup.html" aria-current="page">Sign Up</a>
+    </div>
+  </header>
+
+  <main class="auth-page">
+    <div class="auth-layout">
+      <section class="auth-intro">
+        <p class="section-label">Your next step starts here</p>
+        <h1>Make room for <span>what’s next.</span></h1>
+        <p>Create an account to connect with Prime Tech Solution and share what you’re working toward.</p>
+        <div class="auth-intro-note"><span aria-hidden="true">✦</span><p>Thoughtful digital solutions, built around your goals.</p></div>
+      </section>
+      <section class="auth-card" aria-labelledby="auth-heading">
+        <p class="section-label">Create your account</p>
+        <h2 id="auth-heading">Sign up</h2>
+        <p class="auth-card-copy">Use your email address and create a secure password.</p>
+        <form id="auth-form" class="auth-form" method="post" action="/api/signup">
+          <label class="contact-field">
+            <span>Full name</span>
+            <input name="name" type="text" autocomplete="name" maxlength="120" placeholder="Your name" required>
+          </label>
+          <label class="contact-field">
+            <span>Email address</span>
+            <input name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>
+          </label>
+          <label class="contact-field">
+            <span>Password</span>
+            <input name="password" type="password" autocomplete="new-password" minlength="8" maxlength="72" aria-describedby="password-hint" required>
+          </label>
+          <p class="auth-hint" id="password-hint">Use at least 8 characters with an uppercase letter, a lowercase letter, a number, and a symbol. Maximum 72 bytes.</p>
+          <label class="contact-field">
+            <span>Confirm password</span>
+            <input name="confirmPassword" type="password" autocomplete="new-password" minlength="8" maxlength="72" required>
+          </label>
+          <button class="contact-submit auth-submit" type="submit">Create account <span aria-hidden="true">↗</span></button>
+          <p class="contact-form-status auth-status" id="auth-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="auth-switch">Already have an account? <a href="signin.html">Sign in</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="footer-bottom"><span>© 2026 Prime Tech Solution. All rights reserved.</span><div><a href="index.html">Home</a><a href="contact.html">Start a project</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#top">Back to top ↑</a></div></div></footer>
+  <script src="script.js"></script>
+  <script src="auth-page.js"></script>
+</body>
+</html>

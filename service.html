@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore service details from Prime Tech Solution.">
+  <title>Our Services | Prime Tech Solution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <a class="brand" href="index.html" aria-label="Prime Tech Solution home">
+      <span class="brand-mark" aria-hidden="true"><span>P</span></span>
+      <span>Prime <b>Tech Solution</b></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#about">Team</a>
+      <a href="index.html#insights">Insights</a>
+      <div class="nav-dropdown">
+        <button class="more-button" type="button" aria-expanded="false" aria-controls="more-menu">
+          More <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-dropdown-menu" id="more-menu" hidden>
+          <a href="index.html#testimonials">Testimonials</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="index.html#about">Our Team</a>
+          <a href="index.html#insights">Blogs</a>
+          <a href="careers.html">Careers</a>
+          <a href="payments.html">Payments</a>
+          <div class="nav-mobile-links">
+            <a href="index.html#about">About</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#projects">Our Portfolio</a>
+            <a href="index.html#insights">Insights</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span aria-hidden="true">☾</span>
+      </button>
+      <a class="sign-in" href="signin.html">Sign In</a>
+      <a class="sign-up" href="signup.html">Sign Up</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="service-detail-hero" id="service-page-content" hidden>
+      <div class="service-detail-hero-inner">
+        <p class="service-breadcrumb"><a href="index.html#services">Our Expertise</a><span>/</span><span id="service-breadcrumb-title"></span></p>
+        <p class="eyebrow"><span></span> Prime Tech Solution / Services</p>
+        <h1 id="service-title"></h1>
+        <p class="service-detail-intro" id="service-description"></p>
+        <div class="service-detail-actions">
+          <a class="button button-light" href="index.html#contact">Talk to our team <span>→</span></a>
+          <a class="service-back-link" href="index.html#services">Back to all services</a>
+        </div>
+      </div>
+      <div class="service-detail-index" aria-hidden="true">PTS</div>
+    </section>
+
+    <section class="section service-detail-offerings" id="service-offerings" hidden>
+      <div class="service-detail-heading">
+        <p class="section-label">A focused set of capabilities</p>
+        <h2>How we can help with <span id="service-heading-title"></span></h2>
+        <p>We shape the scope around your goals, users, and existing tools. These are some of the ways we can support your project.</p>
+      </div>
+      <div class="service-offering-grid" id="service-offering-grid"></div>
+    </section>
+
+    <section class="service-process" id="service-process" hidden>
+      <div class="service-process-inner">
+        <div class="service-detail-heading">
+          <p class="section-label">A clear path from idea to launch</p>
+          <h2>A collaborative process, <span>built around you.</span></h2>
+          <p>We keep decisions clear and progress visible at every stage, adapting the plan to the needs of your service and project.</p>
+        </div>
+        <div class="service-process-grid">
+          <article><span>01</span><h3>Understand</h3><p>We learn about your goals, your audience, and the problem you want to solve.</p></article>
+          <article><span>02</span><h3>Plan</h3><p>We agree on priorities, scope, and a practical delivery plan before work begins.</p></article>
+          <article><span>03</span><h3>Create</h3><p>We design and build the solution, sharing progress and refining it with your feedback.</p></article>
+          <article><span>04</span><h3>Improve</h3><p>After delivery, we help you measure results and identify useful next steps.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-why" id="service-why" hidden>
+      <p class="section-label">Why choose Prime Tech Solution?</p>
+      <h2>Why choose us for <span id="why-service-title"></span>?</h2>
+      <p class="service-why-intro">The right partner brings more than technical delivery. We focus on clear decisions, careful execution, and work shaped around the people who will use it.</p>
+      <div class="service-why-grid">
+        <article>
+          <span class="service-why-icon" aria-hidden="true">⌘</span>
+          <h3>Focused expertise</h3>
+          <p>We bring a considered understanding of <span data-service-focus></span> and the practical details that help projects succeed.</p>
+        </article>
+        <article>
+          <span class="service-why-icon" aria-hidden="true">↗</span>
+          <h3>Thoughtful tools and methods</h3>
+          <p>We select reliable approaches that suit your goals, working environment, and future plans.</p>
+        </article>
+        <article>
+          <span class="service-why-icon" aria-hidden="true">⚙</span>
+          <h3>Made for your needs</h3>
+          <p>Recommendations and deliverables are tailored to your audience and workflows, not forced into a one-size-fits-all package.</p>
+        </article>
+        <article>
+          <span class="service-why-icon" aria-hidden="true">◉</span>
+          <h3>Collaborative from day one</h3>
+          <p>You stay involved through clear updates, regular feedback, and support with the next steps.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="service-detail-cta" id="service-cta" hidden>
+      <div>
+        <p class="section-label">Let’s make progress</p>
+        <h2>Have a project in mind?</h2>
+        <p>Tell us what you’re working on and we’ll help you figure out a practical next step.</p>
+      </div>
+      <a class="cta-button" href="index.html#contact"><span>Start a conversation</span><b>↗</b></a>
+    </section>
+
+    <section class="service-not-found" id="service-not-found" hidden>
+      <p class="section-label">Service not found</p>
+      <h1>We couldn't find that service.</h1>
+      <p>Choose a service from our expertise page to see its details.</p>
+      <a class="button button-light" href="index.html#services">Browse our services <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom"><span>© 2026 Prime Tech Solution. All rights reserved.</span><div><a href="index.html#services">All services</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="index.html#top">Back to top ↑</a></div></div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="service-page.js"></script>
+</body>
+</html>

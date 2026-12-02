@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to your Prime Tech Solution account.">
+  <title>Sign In | Prime Tech Solution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-auth-page="signin">
+  <header class="header" id="top">
+    <a class="brand" href="index.html" aria-label="Prime Tech Solution home">
+      <span class="brand-mark" aria-hidden="true"><span>P</span></span>
+      <span>Prime <b>Tech Solution</b></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#insights">Insights</a>
+      <div class="nav-dropdown">
+        <button class="more-button" type="button" aria-expanded="false" aria-controls="more-menu">More <span aria-hidden="true">⌄</span></button>
+        <div class="nav-dropdown-menu" id="more-menu" hidden>
+          <a href="careers.html">Careers</a>
+          <a href="payments.html">Payments</a>
+          <div class="nav-mobile-links">
+            <a href="index.html#about">About</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#insights">Insights</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+      <a class="sign-in" href="signin.html" aria-current="page">Sign In</a>
+      <a class="sign-up" href="signup.html">Sign Up</a>
+    </div>
+  </header>
+
+  <main class="auth-page">
+    <div class="auth-layout">
+      <section class="auth-intro">
+        <p class="section-label">Good to have you back</p>
+        <h1>Let’s keep great ideas <span>moving.</span></h1>
+        <p>Sign in to your Prime Tech Solution account and continue from where you left off.</p>
+        <div class="auth-intro-note"><span aria-hidden="true">✦</span><p>Have a new project in mind? We’re ready to hear about it.</p></div>
+      </section>
+      <section class="auth-card" aria-labelledby="auth-heading">
+        <p class="section-label">Welcome back</p>
+        <h2 id="auth-heading">Sign in</h2>
+        <p class="auth-card-copy">Enter your account details to continue.</p>
+        <form id="auth-form" class="auth-form" method="post" action="/api/login">
+          <label class="contact-field">
+            <span>Email address</span>
+            <input name="email" type="email" autocomplete="username" maxlength="254" placeholder="you@example.com" required>
+          </label>
+          <label class="contact-field">
+            <span>Password</span>
+            <input name="password" type="password" autocomplete="current-password" maxlength="72" required>
+          </label>
+          <button class="contact-submit auth-submit" type="submit">Sign in <span aria-hidden="true">↗</span></button>
+          <p class="contact-form-status auth-status" id="auth-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="auth-switch">New to Prime Tech Solution? <a href="signup.html">Create an account</a></p>
+        <p class="auth-admin-note">Administrator? <a href="admin-login.html">Sign in through the admin portal</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="footer-bottom"><span>© 2026 Prime Tech Solution. All rights reserved.</span><div><a href="index.html">Home</a><a href="contact.html">Start a project</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#top">Back to top ↑</a></div></div></footer>
+  <script src="script.js"></script>
+  <script src="auth-page.js"></script>
+</body>
+</html>

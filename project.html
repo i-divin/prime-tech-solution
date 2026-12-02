@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore a project concept from Prime Tech Solution.">
+  <title>Project | Prime Tech Solution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <a class="brand" href="index.html" aria-label="Prime Tech Solution home">
+      <span class="brand-mark" aria-hidden="true"><span>P</span></span>
+      <span>Prime <b>Tech Solution</b></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#about">Team</a>
+      <a href="index.html#insights">Insights</a>
+      <div class="nav-dropdown">
+        <button class="more-button" type="button" aria-expanded="false" aria-controls="more-menu">
+          More <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-dropdown-menu" id="more-menu" hidden>
+          <a href="index.html#testimonials">Testimonials</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="index.html#about">Our Team</a>
+          <a href="index.html#insights">Blogs</a>
+          <a href="careers.html">Careers</a>
+          <a href="payments.html">Payments</a>
+          <div class="nav-mobile-links">
+            <a href="index.html#about">About</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#projects">Our Portfolio</a>
+            <a href="index.html#insights">Insights</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span aria-hidden="true">☾</span>
+      </button>
+      <a class="sign-in" href="signin.html">Sign In</a>
+      <a class="sign-up" href="signup.html">Sign Up</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="service-detail-hero" id="project-page-content" hidden>
+      <div class="service-detail-hero-inner">
+        <p class="service-breadcrumb"><a href="index.html#projects">Our Portfolio</a><span>/</span><span id="project-breadcrumb-title"></span></p>
+        <p class="eyebrow"><span></span> Prime Tech Solution / Project Concept</p>
+        <h1 id="project-title"></h1>
+        <p class="project-detail-category" id="project-category"></p>
+        <p class="service-detail-intro" id="project-description"></p>
+        <div class="service-detail-actions">
+          <a class="button button-light" href="index.html#contact">Discuss a project <span>→</span></a>
+          <a class="service-back-link" href="index.html#projects">Back to portfolio</a>
+        </div>
+      </div>
+      <div class="service-detail-index" aria-hidden="true">PTS</div>
+    </section>
+
+    <section class="section service-detail-offerings" id="project-highlights" hidden>
+      <div class="service-detail-heading">
+        <p class="section-label">Project overview</p>
+        <h2>Key areas of <span id="project-heading-title"></span></h2>
+        <p id="project-overview"></p>
+      </div>
+      <div class="service-offering-grid" id="project-highlight-grid"></div>
+    </section>
+
+    <section class="service-process" id="project-approach" hidden>
+      <div class="service-process-inner">
+        <div class="service-detail-heading">
+          <p class="section-label">From first sketch to final details</p>
+          <h2>A considered approach to <span>every decision.</span></h2>
+          <p>Each concept balances the intended experience with a coherent visual direction and practical use across devices.</p>
+        </div>
+        <div class="service-process-grid">
+          <article><span>01</span><h3>Define</h3><p>Set the audience, purpose, and essential needs the concept should address.</p></article>
+          <article><span>02</span><h3>Explore</h3><p>Map the core journey and test a few visual and structural directions.</p></article>
+          <article><span>03</span><h3>Shape</h3><p>Develop the selected direction into a clear, consistent experience.</p></article>
+          <article><span>04</span><h3>Refine</h3><p>Review the details and prepare the concept to guide future development.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-detail-cta" id="project-cta" hidden>
+      <div>
+        <p class="section-label">Have an idea of your own?</p>
+        <h2>Let’s shape what comes next.</h2>
+        <p>Tell us about your goals and we’ll help turn them into a clear project direction.</p>
+      </div>
+      <a class="cta-button" href="index.html#contact"><span>Start a conversation</span><b>↗</b></a>
+    </section>
+
+    <section class="service-not-found" id="project-not-found" hidden>
+      <p class="section-label">Project not found</p>
+      <h1>We couldn't find that project.</h1>
+      <p>Choose a project from our portfolio to explore its concept.</p>
+      <a class="button button-light" href="index.html#projects">Browse our portfolio <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom"><span>© 2026 Prime Tech Solution. All rights reserved.</span><div><a href="index.html#projects">Our Portfolio</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="index.html#top">Back to top ↑</a></div></div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="project-page.js"></script>
+</body>
+</html>
