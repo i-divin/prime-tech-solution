@@ -1,31 +1,22 @@
 const assert = require("node:assert/strict");
 const { after, before, test } = require("node:test");
-const fs = require("node:fs");
-const os = require("node:os");
-const path = require("node:path");
-const { spawn, spawnSync } = require("node:child_process");
 const { once } = require("node:events");
-const net = require("node:net");
-const bcrypt = require("bcryptjs");
-const Database = require("better-sqlite3");
+const { newDb } = require("pg-mem");
+process.env.NODE_ENV = "test";
+const {
+  createAdminAccount,
+  createApp,
+  initializeDatabase,
+  setAdminPasswordForAccount,
+} = require("../server");
 
-const root = path.resolve(__dirname, "..");
 const adminEmail = "admin@example.test";
 const adminPassword = "Admin-Access-Password-1";
 const customerEmail = "customer@example.test";
 const customerPassword = "Abcd123!";
-let dataDir;
+let pool;
+let server;
 let baseUrl;
-let serverProcess;
-
-async function findPort() {
-  const server = net.createServer();
-  server.listen(0, "127.0.0.1");
-  await once(server, "listening");
-  const { port } = server.address();
-  await new Promise((resolve, reject) => server.close((error) => error ? reject(error) : resolve()));
-  return port;
-}
 
 function createClient() {
   let cookie = "";
@@ -46,66 +37,26 @@ async function responseJson(response) {
 }
 
 before(async () => {
-  dataDir = fs.mkdtempSync(path.join(os.tmpdir(), "prime-tech-test-"));
-  const database = new Database(path.join(dataDir, "prime-tech-solution.sqlite"));
-  database.exec(`
-    CREATE TABLE users (
-      id INTEGER PRIMARY KEY AUTOINCREMENT,
-      name TEXT NOT NULL,
-      email TEXT NOT NULL UNIQUE COLLATE NOCASE,
-      password_hash TEXT NOT NULL,
-      role TEXT NOT NULL DEFAULT 'customer' CHECK (role IN ('customer', 'admin')),
-      is_active INTEGER NOT NULL DEFAULT 1 CHECK (is_active IN (0, 1)),
-      created_at TEXT NOT NULL
-    );
-  `);
-  const passwordHash = await bcrypt.hash(adminPassword, 4);
-  database.prepare(`
-    INSERT INTO users (name, email, password_hash, role, created_at)
-    VALUES ('Test Administrator', ?, ?, 'admin', ?)
-  `).run(adminEmail, passwordHash, new Date().toISOString());
-  database.close();
+  const memoryDb = newDb({ autoCreateForeignKeyIndices: true });
+  const { Pool: TestPool } = memoryDb.adapters.createPg();
+  pool = new TestPool();
+  await initializeDatabase(pool);
+  await createAdminAccount(pool, adminEmail, "Test Administrator", adminPassword);
 
-  const port = await findPort();
-  baseUrl = `http://127.0.0.1:${port}`;
-  serverProcess = spawn(process.execPath, ["server.js"], {
-    cwd: root,
-    env: {
-      ...process.env,
-      DATA_DIR: dataDir,
-      PORT: String(port),
-      SESSION_SECRET: "integration-test-session-secret-with-more-than-32-characters",
-      NODE_ENV: "test",
-    },
-    stdio: "ignore",
-  });
-
-  let lastError;
-  for (let attempt = 0; attempt < 60; attempt += 1) {
-    if (serverProcess.exitCode !== null) throw new Error(`Test server exited with code ${serverProcess.exitCode}.`);
-    try {
-      const response = await fetch(`${baseUrl}/api/csrf`);
-      if (response.ok) return;
-    } catch (error) {
-      lastError = error;
-    }
-    await new Promise((resolve) => setTimeout(resolve, 200));
-  }
-  throw new Error(`Test server did not start: ${lastError?.message || "unknown startup error"}`);
+  const app = createApp(pool);
+  server = app.listen(0, "127.0.0.1");
+  await once(server, "listening");
+  baseUrl = `http://127.0.0.1:${server.address().port}`;
 });
 
 after(async () => {
-  if (serverProcess && serverProcess.exitCode === null) {
-    serverProcess.kill();
-    await Promise.race([
-      once(serverProcess, "exit"),
-      new Promise((resolve) => setTimeout(resolve, 3000)),
-    ]);
-  }
-  if (dataDir && fs.existsSync(dataDir)) fs.rmSync(dataDir, { recursive: true, force: true });
+  if (server) await new Promise((resolve, reject) => {
+    server.close((error) => error ? reject(error) : resolve());
+  });
+  if (pool) await pool.end();
 });
 
-test("customer and admin sign-in are separate and admin management works end to end", async () => {
+test("auth, inquiries, admin management, legal pages, and portable PostgreSQL storage work", async () => {
   const customer = createClient();
   const csrfResponse = await customer.request("/api/csrf");
   const csrf = (await responseJson(csrfResponse)).csrfToken;
@@ -193,32 +144,12 @@ test("customer and admin sign-in are separate and admin management works end to 
   assert.equal(termsPage.status, 200);
   assert.match(await termsPage.text(), /Terms of <span>use\.<\/span>/);
 
-  const invalidAdminReset = spawnSync(process.execPath, ["server.js", "set-admin-password", adminEmail], {
-    cwd: root,
-    env: {
-      ...process.env,
-      DATA_DIR: dataDir,
-      ADMIN_PASSWORD: "Aa1!xxx",
-      SESSION_SECRET: "integration-test-session-secret-with-more-than-32-characters",
-      NODE_ENV: "test",
-    },
-    encoding: "utf8",
-  });
-  assert.notEqual(invalidAdminReset.status, 0);
-
+  await assert.rejects(
+    setAdminPasswordForAccount(pool, adminEmail, "Aa1!xxx"),
+    /Use at least 8 characters/,
+  );
   const newAdminPassword = "Admin8!xyz";
-  const adminReset = spawnSync(process.execPath, ["server.js", "set-admin-password", adminEmail], {
-    cwd: root,
-    env: {
-      ...process.env,
-      DATA_DIR: dataDir,
-      ADMIN_PASSWORD: newAdminPassword,
-      SESSION_SECRET: "integration-test-session-secret-with-more-than-32-characters",
-      NODE_ENV: "test",
-    },
-    encoding: "utf8",
-  });
-  assert.equal(adminReset.status, 0, adminReset.stderr);
+  await setAdminPasswordForAccount(pool, adminEmail, newAdminPassword);
 
   const inquiryResponse = await customer.request("/api/inquiries", {
     method: "POST",
@@ -286,9 +217,7 @@ test("customer and admin sign-in are separate and admin management works end to 
   assert.equal(disableResponse.status, 200);
   assert.equal((await customer.request("/api/me")).status, 401);
 
-  const database = new Database(path.join(dataDir, "prime-tech-solution.sqlite"), { readonly: true });
-  const savedUser = database.prepare("SELECT password_hash FROM users WHERE email = ?").get(customerEmail);
-  assert.ok(savedUser.password_hash.startsWith("$2"));
-  assert.notEqual(savedUser.password_hash, customerPassword);
-  database.close();
+  const savedUser = await pool.query("SELECT password_hash FROM users WHERE email = $1", [customerEmail]);
+  assert.ok(savedUser.rows[0].password_hash.startsWith("$2"));
+  assert.notEqual(savedUser.rows[0].password_hash, customerPassword);
 });
