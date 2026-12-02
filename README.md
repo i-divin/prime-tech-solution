@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Prime Tech Solution
 
 ## Run locally
@@ -49,3 +50,7 @@ Remove-Item Env:ADMIN_PASSWORD
 - The first administrator is provisioned with the private setup command. Public signup creates customer accounts only.
 - Local mode uses a temporary session secret if `SESSION_SECRET` is not set, so existing sessions expire when the server restarts. Before production, configure a persistent random `SESSION_SECRET` of at least 32 characters, enable HTTPS, set `NODE_ENV=production`, and use a durable backup plan for the SQLite database.
 - This setup is intended for one local/single-server instance. Production hosting, email verification, password recovery, and a production email service are not configured.
+=======
+# Prime-tech-solution
+my website
+>>>>>>> 8c056858734a167f17846badaae83ce8363e8051
